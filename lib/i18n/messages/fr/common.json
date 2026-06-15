@@ -1,0 +1,73 @@
+{
+  "brand": {
+    "name": "Gravity Lines",
+    "tagline": "Expéditions VTT enduro & descente à travers les Andes"
+  },
+  "nav": {
+    "home": "Accueil",
+    "tours": "Expéditions",
+    "riderProfile": "Profil du Rider",
+    "calendar": "Calendrier",
+    "about": "À propos",
+    "gallery": "Galerie",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "cta": {
+    "book": "Réserver",
+    "bookNow": "Réserver",
+    "exploreTours": "Voir les expéditions",
+    "viewAllTours": "Toutes les expéditions",
+    "whatsapp": "Écrire sur WhatsApp",
+    "whatsappShort": "WhatsApp",
+    "learnMore": "Découvrir l'équipe",
+    "contactUs": "Nous contacter",
+    "getQuote": "Demander un devis",
+    "readMore": "Lire la suite",
+    "subscribe": "S'abonner",
+    "bookYourTour": "Réserver votre tour",
+    "sendMessage": "Envoyer",
+    "viewTour": "Voir le tour",
+    "viewAll": "Voir tout"
+  },
+  "footer": {
+    "tagline": "Expéditions de gravity riding guidées à travers les volcans, le páramo et les forêts de nuages de l'Équateur.",
+    "quickLinks": "Liens utiles",
+    "topTours": "Expéditions",
+    "contact": "Contact",
+    "follow": "Suivez-nous",
+    "rights": "Tous droits réservés.",
+    "location": "Quito, Équateur"
+  },
+  "contact": {
+    "whatsappLabel": "WhatsApp",
+    "whatsappNumber": "+593 987 558 510",
+    "whatsappLink": "https://wa.me/593987558510",
+    "salesUsaLabel": "Ventes USA",
+    "salesUsaNumber": "+1 970 531 4997",
+    "email": "info@gravitylines.ec",
+    "base": "Quito, Équateur",
+    "responseHint": "Réponse sous 24 heures. WhatsApp est le plus rapide."
+  },
+  "locale": {
+    "switch": "Langue",
+    "currentLabel": "Langue actuelle"
+  },
+  "common": {
+    "loading": "Chargement…",
+    "empty": "Aucun contenu pour le moment.",
+    "soon": "Bientôt",
+    "from": "À partir de",
+    "duration": "Durée",
+    "difficulty": "Difficulté",
+    "location": "Lieu",
+    "includes": "Inclus",
+    "back": "Retour",
+    "filterAll": "Tous"
+  },
+  "errors": {
+    "notFound": "Page introuvable",
+    "notFoundBody": "Cette page n'existe pas ou a été déplacée.",
+    "backHome": "Retour à l'accueil"
+  }
+}

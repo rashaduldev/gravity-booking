@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Profil du Rider · Gravity Lines",
+    "description": "Gravity Lines est conçu pour des riders à l'aise avec le terrain technique, les longues descentes, l'altitude et les journées de ride consécutives en milieu montagnard naturel."
+  },
+  "hero": {
+    "eyebrow": "Profil du Rider",
+    "title": "À qui appartiennent ces lignes",
+    "subtitle": "Gravity Lines est conçu pour des riders à l'aise avec le terrain technique, les longues descentes, l'altitude et les journées de ride consécutives en milieu montagnard naturel."
+  },
+  "intro": {
+    "eyebrow": "Avant de rouler",
+    "title": "Ce sont des chemins vivants, pas des sentiers construits",
+    "body": [
+      "Tu ne roules pas des sentiers construits pour les vélos. Tu roules des chemins qui existaient bien avant l'arrivée du VTT dans les Andes. Beaucoup de nos lignes ont été façonnées au fil des siècles par des communautés indigènes, des agriculteurs, des commerçants et des bergers se déplaçant en terrain volcanique à haute altitude.",
+      "Ce que nous roulons aujourd'hui, ce sont des chemins vivants — bruts, naturels, imparfaits et profondément gratifiants pour qui sait composer avec le terrain plutôt que lutter contre lui. Ce n'est pas du ride de bike park. Pas de flow trails façonnés à la machine ni de lignes de saut sculptées. Le terrain est réel : roche volcanique, terre meuble, sections racinées, chemins de bétail, dévers, flancs ouverts et surfaces en perpétuel changement."
+    ]
+  },
+  "sections": [
+    {
+      "title": "Niveau technique",
+      "body": "Ces descentes sont conçues pour des riders expérimentés à l'aise sur terrain naturel. Pas besoin d'être un compétiteur ou un athlète pro, mais tu dois déjà te sentir sûr sur des sentiers techniques, gérer les surfaces meubles, choisir tes lignes de façon dynamique et t'adapter quand les conditions changent.\n\nLa terre volcanique sèche peut vite se transformer en boue après la pluie, modifiant totalement l'adhérence, les points de freinage et le choix de ligne. Si une section dépasse ta zone de confort, aucune pression pour la forcer — pousser un passage est toujours acceptable. Les sentiers récompensent la fluidité, l'équilibre et la lecture du terrain bien plus que la vitesse incontrôlée."
+    },
+    {
+      "title": "Exigence physique",
+      "body": "Ce sont des journées complètes en montagne et en altitude, souvent en terrain reculé loin de toute infrastructure urbaine. Le véhicule sert à rejoindre de nombreux points de départ, mais une fois sur le sentier, le rider doit être autonome jusqu'au point d'extraction.\n\nCertaines routes comportent des sections de portage, du terrain irrégulier, une météo changeante et de longues descentes exigeant concentration et énergie constantes. Pas besoin d'être un athlète d'endurance — l'objectif est de rester à l'aise, vigilant et capable de savourer le terrain du début à la fin."
+    },
+    {
+      "title": "Altitude",
+      "body": "Nos routes évoluent des basses altitudes andines au haut terrain volcanique au-dessus de 4 800 m / 15 750 ft. Certaines expériences se déroulent à des altitudes modérées, d'autres s'enfoncent dans le haut terrain volcanique où l'altitude pèse bien plus sur la respiration, la récupération, l'hydratation et l'énergie.\n\nL'altitude affecte chacun différemment, surtout au-dessus de 4 000 m / 13 100 ft. Ceux qui dosent bien leur rythme, restent hydratés et s'adaptent tirent bien plus de l'expérience. Sur les expéditions plus longues, la progression est structurée pour permettre au rider de s'adapter à mesure que l'altitude augmente."
+    },
+    {
+      "title": "Configuration vélo recommandée",
+      "body": "Un VTT enduro moderne est fortement recommandé, idéalement avec au moins 140 mm de débattement arrière et 160 mm avant. Certaines routes se roulent sur des trail bikes plus légers, mais le terrain convient mieux à des configurations stables et agressives, avec de bons freins, une suspension de qualité et des pneus agressifs pour des conditions meubles et variables.\n\nUn vélo bien entretenu est essentiel. La location de vélos peut être possible via des partenaires locaux selon la disponibilité, mais le rider doit prévoir son propre équipement de protection, casque et protections compris."
+    },
+    {
+      "title": "Ce que ce n'est pas",
+      "body": "Ce n'est pas une expérience pour débutants, ni un environnement de bike park léché bâti autour de sentiers parfaits et d'un ride prévisible. Ce n'est pas non plus une course contre la montre ni une démonstration au groupe. Certains roulent plus vite que d'autres, et c'est parfaitement bien. L'objectif est de bien rouler, d'être présent et de profiter de la montagne plutôt que de forcer la vitesse là où elle n'a pas sa place."
+    },
+    {
+      "title": "À qui ça s'adresse",
+      "body": "Tu as l'expérience du terrain technique — par l'enduro, la descente, les sentiers naturels ou des années à chercher des lignes brutes au-delà des bike parks aménagés. Tu aimes lire le terrain, t'adapter aux conditions changeantes et trouver le flow sur des sentiers qui n'ont jamais été pensés pour être prévisibles.\n\nSi l'idée de rouler d'anciens chemins volcaniques façonnés par des générations dans les Andes t'attire plus qu'elle ne t'intimide, tu es sans doute le genre de rider qui a sa place ici. Tu ne cherches pas des sentiers parfaits. Tu cherches des sentiers mémorables."
+    }
+  ],
+  "cta": {
+    "eyebrow": "Ça te ressemble ?",
+    "title": "Trouve ton expédition",
+    "body": "Si c'est le genre de ride que tu recherches, explore nos expéditions ou écris-nous — on t'aide à choisir la bonne route et la bonne région.",
+    "primary": "Voir les expéditions",
+    "secondary": "WhatsApp"
+  }
+}

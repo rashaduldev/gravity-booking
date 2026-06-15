@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "title": "Nosotros · Gravity Lines",
+    "description": "Riders locales, guías certificados y anfitriones apasionados por los Andes del Ecuador."
+  },
+  "hero": {
+    "eyebrow": "Quiénes somos",
+    "title": "Nosotros",
+    "subtitle": "Riders locales, guías certificados y anfitriones que hacen de cada tour algo memorable."
+  },
+  "mission": {
+    "title": "Nuestra misión",
+    "body": "Ofrecer experiencias de MTB de clase mundial en Ecuador combinando conocimiento local, logística premium y pasión genuina por la bici. Cada sendero que guiamos lo hemos rodado cientos de veces."
+  },
+  "vision": {
+    "title": "Nuestra visión",
+    "body": "Posicionar al Ecuador como destino global de MTB gravity, construyendo un turismo sostenible que beneficie a las comunidades locales y preserve los senderos salvajes de los Andes."
+  },
+  "timeline": {
+    "eyebrow": "Línea de tiempo",
+    "title": "Nuestra historia",
+    "subtitle": "De salidas de fin de semana a tour operadora consolidada — así nació Gravity Lines.",
+    "items": [
+      { "year": "2017", "title": "Las primeras líneas", "body": "Un grupo de amigos empieza a mapear singletracks alrededor de los volcanes de Quito y a compartir rutas con riders de paso." },
+      { "year": "2019", "title": "Nace Gravity Lines", "body": "Lanzamiento oficial como la primera tour operadora de enduro y descenso del Ecuador con soporte completo de shuttle." },
+      { "year": "2020", "title": "Travesías multi-día", "body": "Estrenamos las travesías que conectan Cotopaxi, Chimborazo y Baños — el embrión de la ruta Andes to Amazon." },
+      { "year": "2022", "title": "Reconocimiento internacional", "body": "Aparecemos en medios internacionales de MTB y recibimos riders de más de 20 países en una sola temporada." },
+      { "year": "2024", "title": "Full Ecuador Enduro", "body": "Lanzamos el tour insignia de 7 días que recorre la columna andina completa, de Pichincha a Cuenca." }
+    ]
+  },
+  "team": {
+    "eyebrow": "El equipo",
+    "title": "Conoce al equipo",
+    "subtitle": "Gente local, certificada y obsesionada con que cada tour salga perfecto."
+  },
+  "values": {
+    "eyebrow": "Cómo trabajamos",
+    "title": "Nuestros valores",
+    "subtitle": "Los principios que guían cada ruta y cada interacción.",
+    "items": [
+      { "title": "Seguridad primero", "body": "Guías certificados, botiquines completos y briefing detallado antes de cada bajada." },
+      { "title": "Sostenibilidad", "body": "Riding de bajo impacto, alianzas locales y programas activos de mantenimiento de senderos." },
+      { "title": "Comunidad", "body": "Apostamos por las economías locales con alojamiento, comida y empleo en cada destino." },
+      { "title": "Excelencia", "body": "Equipo premium, rutas curadas y atención al detalle en cada parte del viaje." }
+    ]
+  },
+  "cta": {
+    "title": "Listo para ver el catálogo",
+    "body": "Mira los tours que tenemos preparados para esta temporada.",
+    "primary": "Ver todos los tours"
+  },
+  "members": {
+    "andres-vega": {
+      "name": "Andrés Vega",
+      "role": "Fundador y guía principal",
+      "bio": "Quiteño, ingeniero mecánico y rider desde los 14. Lleva una década abriendo líneas en los volcanes del Ecuador."
+    },
+    "maria-torres": {
+      "name": "María Torres",
+      "role": "Operaciones y logística",
+      "bio": "Gestiona shuttles, alojamientos y permisos. Sin ella, ningún tour saldría a tiempo."
+    },
+    "diego-paredes": {
+      "name": "Diego Paredes",
+      "role": "Guía y mecánico de ruta",
+      "bio": "Mecánico certificado por Shimano y guía con más de 1.500 jornadas de descenso a sus espaldas."
+    },
+    "camila-reyes": {
+      "name": "Camila Reyes",
+      "role": "Experiencia del rider y reservas",
+      "bio": "Tu primer contacto con Gravity Lines. Responde mensajes en español, inglés y francés."
+    }
+  }
+}

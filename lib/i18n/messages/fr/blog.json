@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Blog · Gravity Lines",
+    "description": "Histoires de sentier, guides d'itinéraires et conseils pour rouler les Andes."
+  },
+  "hero": {
+    "eyebrow": "Blog",
+    "title": "Histoires de sentier",
+    "subtitle": "Guides d'itinéraires, conseils matériel et récits de nos traversées andines."
+  },
+  "newsletter": {
+    "title": "Recevez nos actualités",
+    "body": "Nouvelles routes, dates ouvertes et offres en avant-première — directement dans votre boîte mail.",
+    "placeholder": "Votre adresse email",
+    "submit": "S'abonner",
+    "success": "Merci pour votre abonnement. Vous aurez bientôt de nos nouvelles."
+  },
+  "cta": {
+    "title": "Des questions ?",
+    "body": "Contactez-nous pour planifier votre voyage ou poser des questions sur nos tours.",
+    "primary": "Nous contacter"
+  },
+  "posts": [
+    {
+      "slug": "top-5-enduro-trails-quito",
+      "tag": "Guide d'itinéraire",
+      "date": "2024-11-15",
+      "title": "Cinq itinéraires enduro à rouler près de Quito",
+      "excerpt": "Des flancs du Pichincha au cratère du Pululahua — notre sélection des meilleurs singletracks à une heure de la capitale.",
+      "body": [
+        { "type": "p", "text": "Quito est cernée par certains des volcans les plus actifs du pays — et pour un rider, ça veut dire une seule chose : du singletrack partout. Voici les cinq qu'on recommande pour un week-end libre." },
+        { "type": "h2", "text": "1. Pichincha — la ligne classique" },
+        { "type": "p", "text": "Départ depuis le TelefériQo, descente technique jusqu'à Cruz Loma. La ligne la plus classique de la ville." },
+        { "type": "h2", "text": "2. Pululahua — dans le cratère" },
+        { "type": "p", "text": "Descente sur le bord du cratère du Pululahua. Vues uniques et un terrain complètement différent du volcanique." },
+        { "type": "h2", "text": "3. Lloa — alpin mais accessible" },
+        { "type": "p", "text": "Navette jusqu'à Lloa, descente à travers la forêt d'eucalyptus et les prairies ouvertes." },
+        { "type": "h2", "text": "4. Antisana — haute montagne" },
+        { "type": "p", "text": "Plus exigeant. On recommande de le faire avec un guide la première fois." },
+        { "type": "h2", "text": "5. Cumbayá DH — le bike park du coin" },
+        { "type": "p", "text": "Pistes construites par la communauté locale. Idéal pour s'entraîner sans aller loin." }
+      ]
+    },
+    {
+      "slug": "what-to-pack-multi-day-mtb-ecuador",
+      "tag": "Matériel",
+      "date": "2024-10-28",
+      "title": "Que mettre dans son sac pour un tour multi-jours en Équateur",
+      "excerpt": "Matériel essentiel, couches de vêtements et conseils pratiques pour rouler dans les Andes — où l'on passe de 4 800 m à la forêt de nuages dans la même journée.",
+      "body": [
+        { "type": "p", "text": "L'astuce avec l'Équateur, c'est qu'on traverse quatre climats dans la journée. Voici la liste qu'on donne aux riders avant un multi-jours." },
+        { "type": "h2", "text": "Les couches" },
+        { "type": "p", "text": "T-shirt technique, manchettes, coupe-vent et un imperméable léger. Oubliez le coton." },
+        { "type": "h2", "text": "Protection" },
+        { "type": "p", "text": "Casque intégral pour la descente, genouillères toujours, coudières si le terrain devient technique." },
+        { "type": "h2", "text": "Hydratation et nutrition" },
+        { "type": "p", "text": "Sac d'hydratation de 2 L minimum et des gels pour les longues journées." }
+      ]
+    },
+    {
+      "slug": "chimborazo-descent-firsthand",
+      "tag": "Aventure",
+      "date": "2024-09-12",
+      "title": "Chimborazo : descendre depuis 4 800 m jusqu'à la vallée",
+      "excerpt": "Récit à la première personne de notre descente la plus extrême — plus de 2 000 m de dénivelé sur le plus haut sommet de l'Équateur.",
+      "body": [
+        { "type": "p", "text": "On arrive au refuge du Chimborazo à six heures du matin. Il fait froid, l'oxygène manque et tout le groupe est silencieux, le regard vers le bas." },
+        { "type": "h2", "text": "Le départ" },
+        { "type": "p", "text": "Les premiers mètres, c'est du sable volcanique. Le vélo flotte avant d'accrocher." },
+        { "type": "h2", "text": "La descente" },
+        { "type": "p", "text": "Deux mille mètres de dénivelé continu. Le paysage change toutes les vingt minutes." },
+        { "type": "h2", "text": "L'arrivée" },
+        { "type": "p", "text": "On arrive en vallée les jambes cuites et le sourire intact. C'est pour ça qu'on roule." }
+      ]
+    },
+    {
+      "slug": "prepare-for-high-altitude-mtb",
+      "tag": "Conseils",
+      "date": "2024-08-05",
+      "title": "Comment se préparer au VTT en haute altitude",
+      "excerpt": "Acclimatation, hydratation et entraînement pour profiter au maximum de votre voyage dans les Andes.",
+      "body": [
+        { "type": "p", "text": "Rouler à 4 000 m n'a rien à voir avec rouler au niveau de la mer. Voici ce qu'on dit aux riders qui viennent de loin." },
+        { "type": "h2", "text": "Acclimatation" },
+        { "type": "p", "text": "Arriver à Quito (2 850 m) au moins 48 heures avant le premier tour. Le corps a besoin de ce temps." },
+        { "type": "h2", "text": "Hydratation" },
+        { "type": "p", "text": "Au moins 3 L d'eau par jour. L'air sec en altitude est trompeur." },
+        { "type": "h2", "text": "Entraînement préalable" },
+        { "type": "p", "text": "Sorties longues et travail de force sur les jambes dans les quatre semaines avant le voyage." }
+      ]
+    }
+  ]
+}

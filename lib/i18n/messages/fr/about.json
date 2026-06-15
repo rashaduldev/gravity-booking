@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "title": "À propos · Gravity Lines",
+    "description": "Riders locaux, guides certifiés et hôtes passionnés qui connaissent les Andes équatoriennes par cœur."
+  },
+  "hero": {
+    "eyebrow": "Qui nous sommes",
+    "title": "À propos",
+    "subtitle": "Riders locaux, guides certifiés et hôtes qui font de chaque tour un moment inoubliable."
+  },
+  "mission": {
+    "title": "Notre mission",
+    "body": "Offrir des expériences VTT de classe mondiale en Équateur en combinant connaissance locale, logistique haut de gamme et passion sincère pour le vélo. Chaque sentier que l'on guide, on l'a roulé des centaines de fois."
+  },
+  "vision": {
+    "title": "Notre vision",
+    "body": "Faire de l'Équateur une destination mondiale de référence pour le VTT gravity, en construisant un tourisme durable qui profite aux communautés locales et protège les sentiers sauvages des Andes."
+  },
+  "timeline": {
+    "eyebrow": "Chronologie",
+    "title": "Notre histoire",
+    "subtitle": "Des sorties du week-end à une vraie tour-opérateur — comment Gravity Lines est né.",
+    "items": [
+      { "year": "2017", "title": "Les premières lignes", "body": "Un groupe d'amis commence à cartographier le singletrack autour des volcans de Quito et à partager les routes avec les riders de passage." },
+      { "year": "2019", "title": "Gravity Lines voit le jour", "body": "Lancement officiel comme première tour-opérateur d'enduro et de descente de l'Équateur, avec navette complète." },
+      { "year": "2020", "title": "Les traversées multi-jours", "body": "Création des traversées qui relient Cotopaxi, Chimborazo et Baños — l'embryon de la route Andes to Amazon." },
+      { "year": "2022", "title": "Reconnaissance internationale", "body": "Mis en avant dans les médias VTT internationaux et accueil de riders de plus de 20 pays en une seule saison." },
+      { "year": "2024", "title": "Full Ecuador Enduro", "body": "Lancement du tour phare de 7 jours qui couvre toute la colonne andine, de Pichincha à Cuenca." }
+    ]
+  },
+  "team": {
+    "eyebrow": "L'équipe",
+    "title": "Rencontrez l'équipe",
+    "subtitle": "Locaux, certifiés, obsédés par la qualité de chaque tour."
+  },
+  "values": {
+    "eyebrow": "Comment on travaille",
+    "title": "Nos valeurs",
+    "subtitle": "Les principes qui guident chaque sortie et chaque échange.",
+    "items": [
+      { "title": "Sécurité d'abord", "body": "Guides certifiés, trousses de premiers secours complètes et briefing détaillé avant chaque descente." },
+      { "title": "Durabilité", "body": "Riding à faible impact, partenariats locaux et programmes actifs d'entretien des sentiers." },
+      { "title": "Communauté", "body": "On soutient les économies locales — hébergement, restauration et emploi à chaque étape." },
+      { "title": "Excellence", "body": "Matériel haut de gamme, itinéraires soignés et attention aux détails du voyage." }
+    ]
+  },
+  "cta": {
+    "title": "Prêt à voir le catalogue ?",
+    "body": "Découvrez les tours préparés pour cette saison.",
+    "primary": "Tous les tours"
+  },
+  "members": {
+    "andres-vega": {
+      "name": "Andrés Vega",
+      "role": "Fondateur et guide principal",
+      "bio": "Originaire de Quito, ingénieur mécanique, rider depuis 14 ans. Une décennie à ouvrir des lignes sur les volcans de l'Équateur."
+    },
+    "maria-torres": {
+      "name": "María Torres",
+      "role": "Opérations et logistique",
+      "bio": "Elle gère les navettes, les hébergements et les permis. Sans elle, aucun tour ne part à l'heure."
+    },
+    "diego-paredes": {
+      "name": "Diego Paredes",
+      "role": "Guide et mécanicien",
+      "bio": "Mécanicien certifié Shimano et guide avec plus de 1 500 journées de descente derrière lui."
+    },
+    "camila-reyes": {
+      "name": "Camila Reyes",
+      "role": "Expérience rider et réservations",
+      "bio": "Votre premier contact avec Gravity Lines. Répond en espagnol, anglais et français."
+    }
+  }
+}

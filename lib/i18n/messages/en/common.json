@@ -1,0 +1,73 @@
+{
+  "brand": {
+    "name": "Gravity Lines",
+    "tagline": "MTB enduro & downhill expeditions across the Andes"
+  },
+  "nav": {
+    "home": "Home",
+    "tours": "Expeditions",
+    "riderProfile": "Rider Profile",
+    "calendar": "Tour Calendar",
+    "about": "About",
+    "gallery": "Gallery",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "cta": {
+    "book": "Book now",
+    "bookNow": "Book",
+    "exploreTours": "Explore expeditions",
+    "viewAllTours": "View all expeditions",
+    "whatsapp": "Message us on WhatsApp",
+    "whatsappShort": "WhatsApp",
+    "learnMore": "Meet the team",
+    "contactUs": "Contact us",
+    "getQuote": "Request a quote",
+    "readMore": "Read more",
+    "subscribe": "Subscribe",
+    "bookYourTour": "Book your tour",
+    "sendMessage": "Send message",
+    "viewTour": "View tour",
+    "viewAll": "View all"
+  },
+  "footer": {
+    "tagline": "Guided gravity riding expeditions through Ecuador's volcanoes, páramo and cloud forests.",
+    "quickLinks": "Quick links",
+    "topTours": "Expeditions",
+    "contact": "Contact",
+    "follow": "Follow us",
+    "rights": "All rights reserved.",
+    "location": "Quito, Ecuador"
+  },
+  "contact": {
+    "whatsappLabel": "WhatsApp",
+    "whatsappNumber": "+593 987 558 510",
+    "whatsappLink": "https://wa.me/593987558510",
+    "salesUsaLabel": "USA sales partner",
+    "salesUsaNumber": "+1 970 531 4997",
+    "email": "info@gravitylines.ec",
+    "base": "Quito, Ecuador",
+    "responseHint": "We reply within 24 hours. WhatsApp is fastest."
+  },
+  "locale": {
+    "switch": "Language",
+    "currentLabel": "Current language"
+  },
+  "common": {
+    "loading": "Loading…",
+    "empty": "Nothing to show yet.",
+    "soon": "Coming soon",
+    "from": "From",
+    "duration": "Duration",
+    "difficulty": "Difficulty",
+    "location": "Location",
+    "includes": "Includes",
+    "back": "Back",
+    "filterAll": "All"
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "notFoundBody": "The page you're looking for doesn't exist or was moved.",
+    "backHome": "Back to home"
+  }
+}

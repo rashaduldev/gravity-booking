@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "title": "Contact · Gravity Lines",
+    "description": "Parle à l'équipe Gravity Lines. WhatsApp est notre canal principal — réponse sous 24 heures."
+  },
+  "hero": {
+    "eyebrow": "Contact",
+    "title": "Parlons-en",
+    "subtitle": "Prêt à réserver ou encore en réflexion — écris-nous par le canal qui te convient. WhatsApp est notre canal principal."
+  },
+  "form": {
+    "title": "Réserve ton expédition",
+    "subtitle": "Dis-nous comment tu roules et quelle expédition t'intéresse. Réponse sous 24 heures.",
+    "fields": {
+      "name": "Nom complet",
+      "email": "E-mail",
+      "phone": "Téléphone / WhatsApp",
+      "tour": "Expédition souhaitée",
+      "dates": "Dates préférées",
+      "datesPlaceholder": "ex. 15–22 mars 2026",
+      "group": "Taille du groupe",
+      "groupPlaceholder": "ex. 4 riders",
+      "message": "Message"
+    },
+    "tourOptions": {
+      "placeholder": "Choisis une expédition",
+      "other": "Autre / pas encore sûr"
+    },
+    "submit": "Envoyer",
+    "success": "Merci. Nous revenons vers toi sous 24 heures pour commencer à planifier ton expédition."
+  },
+  "info": {
+    "title": "Canaux directs",
+    "body": "WhatsApp est notre principal canal de communication et le moyen le plus rapide de nous joindre. Pour les questions plus longues, écris-nous un e-mail.",
+    "items": [
+      { "label": "Base opérationnelle", "value": "Quito, Équateur" },
+      { "label": "Équateur / WhatsApp", "value": "+593 987 558 510" },
+      { "label": "Ventes USA", "value": "+1 970 531 4997" },
+      { "label": "E-mail", "value": "info@gravitylines.ec" },
+      { "label": "Délai de réponse", "value": "Moins de 24 heures. WhatsApp est le plus rapide." }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Les questions les plus fréquentes",
+    "items": [
+      {
+        "q": "Pourquoi l'Équateur ?",
+        "a": "L'Équateur combine terrain volcanique, ride en altitude, forêt de nuages, vallées sèches et logistique efficace dans une géographie compacte — tu enchaînes ainsi de longues descentes naturelles sans perdre de jours en transferts."
+      },
+      {
+        "q": "Ai-je une assurance accident ?",
+        "a": "Une assurance opérationnelle locale de base est incluse pendant les activités guidées. Les riders doivent néanmoins disposer d'une assurance voyage et médicale personnelle couvrant le VTT ou les sports d'aventure."
+      },
+      {
+        "q": "Puis-je personnaliser les dates de mon expédition ?",
+        "a": "Les départs privés et les itinéraires sur mesure peuvent être organisés selon la disponibilité, la taille du groupe et la faisabilité opérationnelle."
+      },
+      {
+        "q": "Quel équipement dois-je apporter ?",
+        "a": "Un casque intégral, des genouillères, un système d'hydratation, des vêtements de ride en couches, des gants, des chaussures de ride et un vélo d'enduro ou de descente bien entretenu."
+      },
+      {
+        "q": "Puis-je louer un vélo et des protections ?",
+        "a": "La location de vélos peut être organisée via des partenaires locaux sélectionnés, selon la disponibilité, les tailles et la réservation à l'avance. Apporte si possible tes propres protections personnelles."
+      },
+      {
+        "q": "Les expéditions incluent-elles les vols ?",
+        "a": "Les vols internationaux et nationaux ne sont pas inclus."
+      },
+      {
+        "q": "Que se passe-t-il en cas de mauvais temps ?",
+        "a": "La météo des Andes change vite et peut varier fortement d'une zone à l'autre. Pluie, brouillard et variations de température n'annulent pas automatiquement le ride. Le choix des routes et le déroulé quotidien peuvent s'adapter selon l'accès, la qualité du terrain et les conditions de montagne."
+      },
+      {
+        "q": "Qu'est-ce qui est inclus ?",
+        "a": "Les inclusions finales sont en cours de confirmation. Les inclusions attendues peuvent comprendre l'hébergement, les petits-déjeuners, certains repas, le guidage, les transitions en véhicule, l'assistance mécanique de base, l'assurance opérationnelle locale et un soutien sélectionné les jours de ride."
+      },
+      {
+        "q": "Qu'est-ce qui n'est pas inclus ?",
+        "a": "Les exclusions finales sont en cours de confirmation. Les exclusions attendues peuvent comprendre les vols, l'assurance voyage personnelle, les dépenses personnelles, certains repas, l'alcool, les pourboires, la location de vélo, les protections et les options additionnelles."
+      },
+      {
+        "q": "Combien de riders par groupe ?",
+        "a": "La taille des groupes est en cours de définition. Gravity Lines opère en petit groupe pour améliorer la sécurité, le rythme, la flexibilité et l'expérience."
+      },
+      {
+        "q": "Quelle est la politique d'annulation ?",
+        "a": "La politique d'annulation est en cours de finalisation et sera communiquée dans le cadre de l'onboarding rider après confirmation de la réservation."
+      },
+      {
+        "q": "Puis-je prolonger mon séjour en Équateur ?",
+        "a": "Des nuits supplémentaires optionnelles à Quito peuvent être organisées sur demande, selon la disponibilité."
+      }
+    ]
+  }
+}

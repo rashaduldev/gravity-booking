@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "title": "Expediciones · Gravity Lines",
+    "description": "Expediciones guiadas de MTB enduro y descenso por los Andes ecuatorianos — descensos volcánicos, corredores de alta montaña y logística con shuttle para riders experimentados."
+  },
+  "hero": {
+    "eyebrow": "Expediciones",
+    "title": "Nuestras expediciones",
+    "subtitle": "Ecuador no es un bike park. Es más grande, más áspero, más empinado y mucho menos predecible. Gravity Lines nació para rodar ese lado de los Andes."
+  },
+  "filters": {
+    "all": "Todas",
+    "expedition": "Expediciones",
+    "private": "Privado"
+  },
+  "process": {
+    "eyebrow": "Cómo funciona",
+    "title": "Del primer mensaje al primer descenso",
+    "subtitle": "Un proceso simple — tu único trabajo es rodar.",
+    "steps": [
+      { "number": "01", "title": "Elige tu expedición", "body": "Empieza con Highline Traverse o cuéntanos cómo ruedas — te orientamos hacia la ruta y región adecuadas." },
+      { "number": "02", "title": "Reserva tu lugar", "body": "Asegura tus fechas con un depósito. Nos encargamos del shuttle, alojamiento, permisos y logística diaria." },
+      { "number": "03", "title": "Llega y rueda", "body": "Te recibimos en Quito, preparamos la bici y te ponemos sobre terreno andino real." },
+      { "number": "04", "title": "Rueda los Andes", "body": "Descensos volcánicos, bosque nublado, líneas de montaña seca — variedad de terreno, ritmo y calidad por encima de cantidad." }
+    ]
+  },
+  "cta": {
+    "title": "¿Listo para rodar los Andes?",
+    "body": "Reserva tus fechas o pregúntanos lo que quieras sobre nuestras expediciones. WhatsApp es la forma más rápida de contactarnos.",
+    "primary": "Contáctanos",
+    "secondary": "WhatsApp"
+  },
+  "pricing": {
+    "from": "Desde",
+    "quote": "Solicitar cotización"
+  },
+  "calendar": {
+    "meta": {
+      "title": "Calendario · Gravity Lines",
+      "description": "Próximas fechas de expediciones de Gravity Lines por los Andes ecuatorianos. Las fechas se están definiendo — solicita tu ventana preferida."
+    },
+    "hero": {
+      "eyebrow": "Calendario",
+      "title": "Calendario de expediciones",
+      "subtitle": "Las fechas de salida confirmadas se están definiendo. Cuéntanos tu ventana preferida y te reservamos un lugar."
+    },
+    "status": {
+      "title": "Fechas de la próxima temporada muy pronto",
+      "body": "Estamos definiendo el calendario de la próxima temporada. Mientras tanto, se pueden organizar salidas privadas y fechas a medida a pedido — escríbenos y armamos una ventana en torno a tu grupo."
+    },
+    "expeditionsTitle": "Expediciones abiertas para reservar",
+    "requestDates": "Solicitar fechas",
+    "cta": {
+      "title": "¿Quieres acceso anticipado a las fechas?",
+      "body": "Escríbenos para registrar tu interés y ser el primero en saber cuándo se abren las salidas.",
+      "primary": "Contáctanos",
+      "secondary": "WhatsApp"
+    }
+  },
+  "items": {
+    "highline-traverse": {
+      "name": "Highline Traverse",
+      "summary": "Una expedición de gravedad multi-región a través de descensos volcánicos, corredores de alta montaña y las zonas de riding más representativas de los Andes ecuatorianos.",
+      "description": "Highline Traverse es la experiencia de riding más completa de Gravity Lines — un viaje de nueve días que conecta los Andes centrales y del norte a través del riding de gravedad, el movimiento regional y un terreno que cambia con rapidez.\n\nLa expedición recorre altiplanos volcánicos, bosques nublados, líneas de montaña seca y rutas históricas moldeadas por la geografía, el clima y las comunidades que aún las transitan. En lugar de quedarse en una sola zona, la ruta atraviesa múltiples regiones de Ecuador con transiciones en vehículo para acceder a distintos ecosistemas, elevaciones y estilos de terreno.\n\nDesde las laderas volcánicas alrededor de Quito hasta los enormes descensos cerca del Chimborazo y las flowlines secas sobre el Valle del Chota, cada etapa muestra una cara distinta del riding andino. Una etapa emblemática es el descenso de Mamarumi — una ruta histórica que conecta la alta montaña andina con las tierras bajas subtropicales — mientras que el descenso de los Hieleros comienza por encima de los 4.800 m / 15.750 ft y baja por páramo alpino expuesto.\n\nA pesar de cubrir gran parte de los Andes ecuatorianos, la expedición se diseña intencionalmente en torno a solo tres bases de alojamiento, minimizando los cambios constantes de hotel y la fatiga logística para que los riders se enfoquen en la recuperación, la calidad del riding y el flujo general. Construida para experimentar Ecuador a través del riding de gravedad — no simplemente para atravesarlo.",
+      "category": "Expedición",
+      "location": "Centro y Norte del Ecuador",
+      "duration": "9 días / 8 noches",
+      "difficulty": "Avanzado",
+      "includes": [
+        "Expedición con shuttle y transiciones en vehículo",
+        "Tres bases de alojamiento cuidadosamente seleccionadas",
+        "Desayuno diario, con apoyo de comidas en días de riding seleccionados",
+        "Navegación guiada, gestión de terreno y ritmo",
+        "Reparaciones básicas y asistencia mecánica en ruta",
+        "Cobertura de seguro operativo local",
+        "Llegada y salida desde Quito (UIO)"
+      ]
+    },
+    "northern-flowlines": {
+      "name": "Northern Flowlines",
+      "summary": "Una experiencia enfocada en los Andes del norte — líneas más rápidas, secas y fluidas por la región de Ibarra, el Valle del Chota y la tierra volcánica.",
+      "description": "Northern Flowlines es una expedición independiente del norte de los Andes construida en torno a un riding rápido y expresivo: terreno de montaña seca, tierra volcánica, largas travesías abiertas y transiciones de bosque nublado por la región de Ibarra, el Valle del Chota y la zona de Aloburo.\n\nEspera un carácter más rápido, seco y juguetón que Highline Traverse — aún avanzado y plenamente de montaña.\n\nLa descripción completa, el itinerario y las fechas están en desarrollo. Escríbenos para registrar tu interés anticipado o conversar sobre una salida privada.",
+      "category": "Expedición",
+      "location": "Andes del Norte · Ibarra / Valle del Chota",
+      "duration": "Próximamente",
+      "difficulty": "Avanzado",
+      "includes": [
+        "Expedición independiente del norte de los Andes",
+        "Riding rápido, seco y expresivo",
+        "Itinerario completo en desarrollo"
+      ]
+    },
+    "central-icons": {
+      "name": "Central Icons",
+      "summary": "Una experiencia icónica de los Andes centrales en torno a las grandes zonas de riding volcánico de Ecuador — Cotopaxi, Chimborazo y el alto páramo.",
+      "description": "Central Icons es una expedición de los Andes centrales, enfocada en lo volcánico, construida en torno a las zonas de riding más icónicas de Ecuador — Cotopaxi, Chimborazo, Mamarumi, Hieleros y el alto páramo.\n\nEspera una experiencia icónica, volcánica, exigente y guiada por el terreno, con una logística más compleja. El producto no se sobreprometerá hasta que su estructura operativa esté plenamente definida.\n\nLa descripción completa, el itinerario y las fechas están en desarrollo. Escríbenos para registrar tu interés anticipado o conversar sobre una salida privada.",
+      "category": "Expedición",
+      "location": "Andes Centrales · Cotopaxi / Chimborazo",
+      "duration": "Próximamente",
+      "difficulty": "Avanzado",
+      "includes": [
+        "Zonas de riding volcánico icónicas",
+        "Etapas guiadas por el terreno, de alto impacto",
+        "Itinerario completo en desarrollo"
+      ]
+    },
+    "custom-departures": {
+      "name": "Salidas Privadas y a Medida",
+      "summary": "Salidas privadas de grupo e itinerarios a medida diseñados según tus fechas, nivel de riding y objetivos.",
+      "description": "Las salidas privadas y los itinerarios a medida pueden organizarse según disponibilidad, tamaño del grupo y viabilidad operativa. Ideal para grupos de riders consolidados, clubes o riders que buscan fechas, regiones o ritmos específicos.\n\nConstruimos la ruta en torno a tu nivel y objetivos manteniendo la misma filosofía terrain-first y de logística ligera que define cada expedición de Gravity Lines.",
+      "category": "Privado",
+      "location": "Ecuador",
+      "duration": "Flexible",
+      "difficulty": "A convenir",
+      "includes": [
+        "Planificación de itinerario a medida",
+        "Guiado privado",
+        "Fechas y tamaño de grupo flexibles",
+        "Logística y alojamiento personalizados"
+      ]
+    }
+  }
+}

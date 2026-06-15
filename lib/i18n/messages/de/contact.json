@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "title": "Kontakt · Gravity Lines",
+    "description": "Sprich mit dem Gravity-Lines-Team. WhatsApp ist unser Hauptkanal — wir antworten innerhalb von 24 Stunden."
+  },
+  "hero": {
+    "eyebrow": "Kontakt",
+    "title": "Sprechen wir",
+    "subtitle": "Bereit zu reservieren oder noch am Abwägen — melde dich über den Kanal, der dir am besten passt. WhatsApp ist unser Hauptkanal."
+  },
+  "form": {
+    "title": "Reserviere deine Expedition",
+    "subtitle": "Erzähl uns, wie du fährst und welche Expedition dich interessiert. Wir antworten innerhalb von 24 Stunden.",
+    "fields": {
+      "name": "Vollständiger Name",
+      "email": "E-Mail",
+      "phone": "Telefon / WhatsApp",
+      "tour": "Expedition von Interesse",
+      "dates": "Wunschtermine",
+      "datesPlaceholder": "z. B. 15.–22. März 2026",
+      "group": "Gruppengröße",
+      "groupPlaceholder": "z. B. 4 Fahrer",
+      "message": "Nachricht"
+    },
+    "tourOptions": {
+      "placeholder": "Expedition wählen",
+      "other": "Andere / noch unsicher"
+    },
+    "submit": "Nachricht senden",
+    "success": "Danke. Wir melden uns innerhalb von 24 Stunden, um deine Expedition zu planen."
+  },
+  "info": {
+    "title": "Direkte Kanäle",
+    "body": "WhatsApp ist unser wichtigster Kommunikationskanal und der schnellste Weg zu uns. Für längere Fragen schreib uns eine E-Mail.",
+    "items": [
+      { "label": "Operative Basis", "value": "Quito, Ecuador" },
+      { "label": "Ecuador / WhatsApp", "value": "+593 987 558 510" },
+      { "label": "Vertrieb USA", "value": "+1 970 531 4997" },
+      { "label": "E-Mail", "value": "info@gravitylines.ec" },
+      { "label": "Antwortzeit", "value": "Unter 24 Stunden. WhatsApp ist am schnellsten." }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Was Fahrer am häufigsten fragen",
+    "items": [
+      {
+        "q": "Warum Ecuador?",
+        "a": "Ecuador vereint vulkanisches Gelände, Höhen-Riding, Nebelwald, trockene Täler und effiziente Logistik in einer kompakten Geografie — so verbindest du lange natürliche Abfahrten, ohne Tage an Transfers zu verlieren."
+      },
+      {
+        "q": "Habe ich eine Unfallversicherung?",
+        "a": "Während der geführten Aktivitäten ist eine grundlegende lokale operative Versicherung enthalten. Fahrer müssen dennoch eine persönliche Reise- und Krankenversicherung mit Deckung für Mountainbiking bzw. Abenteuersport haben."
+      },
+      {
+        "q": "Kann ich die Termine meiner Expedition anpassen?",
+        "a": "Private Touren und individuelle Reisepläne können je nach Verfügbarkeit, Gruppengröße und operativer Machbarkeit organisiert werden."
+      },
+      {
+        "q": "Welche Ausrüstung sollte ich mitbringen?",
+        "a": "Einen Fullface-Helm, Knieschutz, ein Trinksystem, Fahrbekleidung im Zwiebelprinzip, Handschuhe, Fahrschuhe und ein gut gewartetes Enduro- oder Downhill-Bike."
+      },
+      {
+        "q": "Kann ich Bike und Schutzausrüstung mieten?",
+        "a": "Bike-Miete kann über ausgewählte lokale Partner je nach Verfügbarkeit, Größe und Vorbestellung organisiert werden. Eigene persönliche Schutzausrüstung solltest du nach Möglichkeit selbst mitbringen."
+      },
+      {
+        "q": "Sind Flüge in den Expeditionen enthalten?",
+        "a": "Internationale und nationale Flüge sind nicht enthalten."
+      },
+      {
+        "q": "Was passiert bei schlechtem Wetter?",
+        "a": "Das Wetter in den Anden ändert sich schnell und kann zwischen Fahrgebieten stark variieren. Regen, Nebel und Temperaturschwankungen führen nicht automatisch zur Absage. Routenwahl und Tagesablauf können sich je nach Zugang, Geländequalität und Bergbedingungen anpassen."
+      },
+      {
+        "q": "Was ist inbegriffen?",
+        "a": "Die endgültigen Leistungen werden noch bestätigt. Erwartete Leistungen können Unterkunft, Frühstück, ausgewählte Mahlzeiten, Guiding, fahrzeuggestützte Übergänge, einfache mechanische Hilfe, lokale operative Versicherung und ausgewählte Unterstützung an Fahrtagen umfassen."
+      },
+      {
+        "q": "Was ist nicht inbegriffen?",
+        "a": "Die endgültigen Ausschlüsse werden noch bestätigt. Erwartete Ausschlüsse können Flüge, persönliche Reiseversicherung, persönliche Ausgaben, einige Mahlzeiten, Alkohol, Trinkgelder, Bike-Miete, Schutzausrüstung und optionale Extras umfassen."
+      },
+      {
+        "q": "Wie viele Fahrer sind in jeder Gruppe?",
+        "a": "Die Gruppengröße wird noch festgelegt. Gravity Lines fährt im Kleingruppenformat, um Sicherheit, Tempo, Flexibilität und Erlebnis zu verbessern."
+      },
+      {
+        "q": "Wie lautet die Stornobedingung?",
+        "a": "Die Stornobedingungen werden derzeit finalisiert und im Rahmen des Rider-Onboardings nach der Buchungsbestätigung mitgeteilt."
+      },
+      {
+        "q": "Kann ich meinen Aufenthalt in Ecuador verlängern?",
+        "a": "Optionale zusätzliche Nächte in Quito können auf Anfrage und nach Verfügbarkeit organisiert werden."
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Perfil del Rider · Gravity Lines",
+    "description": "Gravity Lines está diseñado para riders cómodos con el terreno técnico, los descensos largos, la altitud y las jornadas de riding consecutivas en entornos de montaña naturales."
+  },
+  "hero": {
+    "eyebrow": "Perfil del Rider",
+    "title": "Quién pertenece a estas líneas",
+    "subtitle": "Gravity Lines está diseñado para riders cómodos con el terreno técnico, los descensos largos, la altitud y las jornadas de riding consecutivas en entornos de montaña naturales."
+  },
+  "intro": {
+    "eyebrow": "Antes de rodar",
+    "title": "Son caminos vivos, no senderos construidos",
+    "body": [
+      "No estás rodando senderos construidos para bicis. Estás rodando caminos que existían mucho antes de que el mountain bike llegara a los Andes. Muchas de nuestras líneas fueron formadas durante siglos por comunidades indígenas, agricultores, comerciantes y arrieros que se movían por terreno volcánico a gran altitud.",
+      "Lo que rodamos hoy son caminos vivos — crudos, naturales, imperfectos y profundamente gratificantes para quienes saben moverse con el terreno en lugar de luchar contra él. Esto no es riding de bike park. No hay flow trails construidos a máquina ni líneas de saltos esculpidas. El terreno es real: roca volcánica, tierra suelta, secciones con raíces, caminos de ganado, curvas con peralte invertido, laderas abiertas y superficies en constante cambio."
+    ]
+  },
+  "sections": [
+    {
+      "title": "Nivel técnico",
+      "body": "Estos descensos están diseñados para riders experimentados, cómodos en terreno natural. No necesitas ser corredor ni atleta profesional, pero ya deberías sentirte seguro rodando senderos técnicos, gestionando superficies sueltas, eligiendo líneas de forma dinámica y adaptándote cuando cambian las condiciones.\n\nLa tierra volcánica seca puede convertirse rápidamente en barro tras la lluvia, cambiando por completo el agarre, los puntos de frenado y la elección de línea. Si una sección queda fuera de tu zona de confort, no hay presión por forzarla — caminar un obstáculo siempre es aceptable. Los senderos premian la fluidez, el equilibrio y la lectura del terreno mucho más que la velocidad descontrolada."
+    },
+    {
+      "title": "Exigencia física",
+      "body": "Son jornadas completas en la montaña y en altitud, a menudo en terreno remoto y lejos de la infraestructura urbana. Se usa acceso en vehículo para llegar a muchos puntos de inicio, pero una vez en el sendero el rider debe ser autosuficiente hasta el punto de extracción.\n\nAlgunas rutas incluyen secciones de empuje, terreno irregular, clima cambiante y descensos largos que exigen foco y energía constantes. No necesitas ser un atleta de resistencia — el objetivo es mantenerte cómodo, alerta y capaz de disfrutar el terreno de principio a fin."
+    },
+    {
+      "title": "Altitud",
+      "body": "Nuestras rutas operan desde elevaciones andinas más bajas hasta alto terreno volcánico por encima de los 4.800 m / 15.750 ft. Algunas experiencias se desarrollan en elevaciones moderadas, mientras que otras se adentran en alto terreno volcánico donde la altitud pesa mucho más en la respiración, la recuperación, la hidratación y la energía.\n\nLa altitud afecta a cada persona de forma distinta, sobre todo por encima de los 4.000 m / 13.100 ft. Quienes dosifican bien su ritmo, se mantienen hidratados y se adaptan obtienen mucho más de la experiencia. En las expediciones largas, la progresión está estructurada para que el rider se adapte a medida que aumenta la altitud."
+    },
+    {
+      "title": "Setup de bici recomendado",
+      "body": "Se recomienda firmemente una bici de enduro moderna, idealmente con al menos 140 mm de recorrido trasero y 160 mm delantero. Algunas rutas pueden rodarse con trail bikes más ligeras, pero el terreno se adapta mejor a configuraciones estables y agresivas, con buenos frenos, suspensión de calidad y neumáticos agresivos para condiciones sueltas y variables.\n\nUna bici bien mantenida es esencial. El alquiler de bicis puede estar disponible con partners locales según disponibilidad, pero el rider debe traer su propio equipo de protección, incluyendo casco y protecciones."
+    },
+    {
+      "title": "Lo que esto no es",
+      "body": "Esto no es una experiencia para principiantes ni un entorno pulido de bike park construido en torno a senderos perfectos y riding predecible. Tampoco se trata de competir contra el reloj ni de demostrar algo al grupo. Algunos riders van más rápido que otros, y eso está perfectamente bien. El objetivo es rodar bien, estar presente y disfrutar de la montaña en lugar de forzar velocidad donde no corresponde."
+    },
+    {
+      "title": "Quién pertenece aquí",
+      "body": "Tienes experiencia rodando terreno técnico — a través del enduro, el descenso, los senderos naturales o años buscando líneas crudas más allá de los bike parks. Disfrutas leer el terreno, adaptarte a condiciones cambiantes y encontrar flow en senderos que nunca fueron diseñados para ser predecibles.\n\nSi la idea de rodar antiguos caminos volcánicos formados por generaciones de personas que se movían por los Andes te atrae más de lo que te intimida, probablemente eres el tipo de rider que pertenece aquí. No buscas senderos perfectos. Buscas senderos memorables."
+    }
+  ],
+  "cta": {
+    "eyebrow": "¿Te suena?",
+    "title": "Encuentra tu expedición",
+    "body": "Si este es el tipo de riding que buscas, explora nuestras expediciones o escríbenos — te ayudamos a elegir la ruta y región adecuadas.",
+    "primary": "Ver expediciones",
+    "secondary": "WhatsApp"
+  }
+}

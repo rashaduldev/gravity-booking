@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "Gravity Lines — Expediciones de MTB Enduro y Descenso por los Andes",
+    "description": "Expediciones guiadas de MTB por el diverso terreno de montaña del Ecuador, diseñadas para riders experimentados que buscan descensos técnicos, logística eficiente y alojamientos cuidados."
+  },
+  "hero": {
+    "eyebrow": "Ecuador · Andes",
+    "title": "Expediciones de MTB Enduro y Descenso por los Andes",
+    "subtitle": "Expediciones guiadas de MTB por el diverso terreno de montaña del Ecuador, diseñadas para riders experimentados que buscan descensos técnicos, logística eficiente y alojamientos cuidados.",
+    "primaryCta": "Ver expediciones",
+    "secondaryCta": "Reservar"
+  },
+  "stats": {
+    "title": "Construido en torno al terreno",
+    "items": [
+      { "value": 4800, "label": "Altitud máxima (m)" },
+      { "value": 9, "label": "Días · expedición insignia" },
+      { "value": 3, "label": "Bases de alojamiento" },
+      { "value": 5, "label": "Ecosistemas en un viaje" }
+    ]
+  },
+  "categories": {
+    "eyebrow": "Por qué Gravity Lines",
+    "title": "Por qué somos diferentes",
+    "subtitle": "Claro, directo y construido en torno al riding — no al turismo genérico.",
+    "items": [
+      {
+        "title": "Geografía",
+        "body": "La geografía compacta del Ecuador permite a los riders experimentar múltiples ecosistemas — páramo, bosque nublado, terreno andino seco y zonas subtropicales — dentro de una sola expedición, manteniendo la logística eficiente y un flujo constante durante todo el viaje."
+      },
+      {
+        "title": "Ejecución",
+        "body": "Itinerarios bien dosificados que equilibran jornadas exigentes con recuperación, aclimatación y tiempo significativo fuera de la bici — manteniendo un ritmo consistente en toda la expedición."
+      },
+      {
+        "title": "Conexión local",
+        "body": "La experiencia va más allá de los senderos: los paisajes, los pueblos de montaña, la comida y la cultura del riding que definen los Andes ecuatorianos."
+      }
+    ]
+  },
+  "marquee": {
+    "items": ["Quito", "Chimborazo", "Cotopaxi", "Mamarumi", "Hieleros", "Valle del Chota", "Imbabura", "Otavalo"]
+  },
+  "aboutPreview": {
+    "eyebrow": "Quiénes somos",
+    "title": "No somos una agencia de turismo. Somos un equipo de expediciones de gravedad.",
+    "body1": "Gravity Lines debe sentirse técnico, sólido, centrado en el rider y premium — conectado con el terreno andino real. Construimos expediciones guiadas de riding de gravedad por el Ecuador en torno al terreno crudo, la logística eficiente y el conocimiento local.",
+    "body2": "Grupos pequeños, riding terrain-first, ritmo y recuperación cuidados, y rutas moldeadas por experiencia local real — no un tour empaquetado. Tu trabajo es rodar; del resto nos encargamos nosotros.",
+    "cta": "Sobre Gravity Lines"
+  },
+  "parallax": {
+    "title": "¿Por qué rodar Ecuador?",
+    "subtitle": "Terreno volcánico, riding de altura y verdadera diversidad de senderos en una geografía compacta. En un solo viaje atraviesas bosque nublado, páramo, alta montaña andina, valles secos y zonas subtropicales — encadenando largos descensos naturales sin perder días en traslados."
+  },
+  "testimonials": {
+    "eyebrow": "Voces de los riders",
+    "title": "Lo que dicen los riders",
+    "subtitle": "Comentarios reales de quienes han rodado los Andes con nosotros."
+  },
+  "cta": {
+    "eyebrow": "Planea tu expedición",
+    "title": "¿Listo para rodar los Andes?",
+    "body": "Reserva tus fechas o pregúntanos lo que quieras sobre nuestras expediciones. Salidas privadas e itinerarios a medida disponibles para grupos.",
+    "primary": "Contáctanos",
+    "secondary": "WhatsApp directo"
+  }
+}

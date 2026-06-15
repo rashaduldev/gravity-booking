@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "Gravity Lines — Expéditions VTT Enduro & Descente à travers les Andes",
+    "description": "Expéditions VTT guidées à travers le terrain montagneux varié de l'Équateur, conçues pour des riders expérimentés en quête de descentes techniques, d'une logistique efficace et d'hébergements soignés."
+  },
+  "hero": {
+    "eyebrow": "Équateur · Andes",
+    "title": "Expéditions VTT Enduro & Descente à travers les Andes",
+    "subtitle": "Expéditions VTT guidées à travers le terrain montagneux varié de l'Équateur, conçues pour des riders expérimentés en quête de descentes techniques, d'une logistique efficace et d'hébergements soignés.",
+    "primaryCta": "Voir les expéditions",
+    "secondaryCta": "Réserver"
+  },
+  "stats": {
+    "title": "Construit autour du terrain",
+    "items": [
+      { "value": 4800, "label": "Altitude max (m)" },
+      { "value": 9, "label": "Jours · expédition phare" },
+      { "value": 3, "label": "Bases d'hébergement" },
+      { "value": 5, "label": "Écosystèmes en un voyage" }
+    ]
+  },
+  "categories": {
+    "eyebrow": "Pourquoi Gravity Lines",
+    "title": "Pourquoi nous sommes différents",
+    "subtitle": "Clair, direct et construit autour du ride — pas du tourisme générique.",
+    "items": [
+      {
+        "title": "Géographie",
+        "body": "La géographie compacte de l'Équateur permet aux riders de vivre plusieurs écosystèmes — páramo, forêt de nuages, terrain andin sec et zones subtropicales — au sein d'une seule expédition, tout en gardant une logistique efficace et un flux fluide tout au long du voyage."
+      },
+      {
+        "title": "Exécution",
+        "body": "Des itinéraires bien rythmés qui équilibrent des journées de ride exigeantes avec récupération, acclimatation et temps utile hors du vélo — pour un rythme constant sur toute l'expédition."
+      },
+      {
+        "title": "Connexion locale",
+        "body": "L'expérience dépasse les sentiers : les paysages, les villages de montagne, la cuisine et la culture du ride qui définissent les Andes équatoriennes."
+      }
+    ]
+  },
+  "marquee": {
+    "items": ["Quito", "Chimborazo", "Cotopaxi", "Mamarumi", "Hieleros", "Vallée du Chota", "Imbabura", "Otavalo"]
+  },
+  "aboutPreview": {
+    "eyebrow": "Qui nous sommes",
+    "title": "Pas une agence de tourisme. Une équipe d'expéditions gravity.",
+    "body1": "Gravity Lines doit se sentir technique, ancré, centré sur le rider et premium — connecté à un vrai terrain andin. Nous construisons des expéditions de gravity riding guidées à travers l'Équateur autour du terrain brut, d'une logistique efficace et de la connaissance locale.",
+    "body2": "Petits groupes, ride terrain-first, rythme et récupération soignés, et des routes façonnées par une vraie expérience locale — pas un séjour clé en main. Ton travail, c'est de rouler ; on s'occupe du reste.",
+    "cta": "À propos de Gravity Lines"
+  },
+  "parallax": {
+    "title": "Pourquoi rouler l'Équateur ?",
+    "subtitle": "Terrain volcanique, ride en altitude et vraie diversité de sentiers dans une géographie compacte. En un seul voyage, tu traverses forêt de nuages, páramo, haute montagne andine, vallées sèches et zones subtropicales — en enchaînant de longues descentes naturelles sans perdre de jours en transferts."
+  },
+  "testimonials": {
+    "eyebrow": "Par les riders",
+    "title": "Ce que disent les riders",
+    "subtitle": "Des retours honnêtes de ceux qui ont roulé les Andes avec nous."
+  },
+  "cta": {
+    "eyebrow": "Planifie ton expédition",
+    "title": "Prêt à rouler les Andes ?",
+    "body": "Réserve tes dates ou pose-nous toutes tes questions sur nos expéditions. Départs privés et itinéraires sur mesure disponibles pour les groupes.",
+    "primary": "Nous contacter",
+    "secondary": "Écrire sur WhatsApp"
+  }
+}

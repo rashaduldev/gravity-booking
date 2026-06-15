@@ -1,0 +1,73 @@
+{
+  "brand": {
+    "name": "Gravity Lines",
+    "tagline": "MTB-Enduro- & Downhill-Expeditionen durch die Anden"
+  },
+  "nav": {
+    "home": "Start",
+    "tours": "Expeditionen",
+    "riderProfile": "Rider-Profil",
+    "calendar": "Kalender",
+    "about": "Über uns",
+    "gallery": "Galerie",
+    "blog": "Blog",
+    "contact": "Kontakt"
+  },
+  "cta": {
+    "book": "Jetzt buchen",
+    "bookNow": "Buchen",
+    "exploreTours": "Expeditionen ansehen",
+    "viewAllTours": "Alle Expeditionen",
+    "whatsapp": "Auf WhatsApp schreiben",
+    "whatsappShort": "WhatsApp",
+    "learnMore": "Team kennenlernen",
+    "contactUs": "Kontakt",
+    "getQuote": "Angebot anfragen",
+    "readMore": "Weiterlesen",
+    "subscribe": "Abonnieren",
+    "bookYourTour": "Tour buchen",
+    "sendMessage": "Nachricht senden",
+    "viewTour": "Tour ansehen",
+    "viewAll": "Alle ansehen"
+  },
+  "footer": {
+    "tagline": "Geführte Gravity-Expeditionen durch Ecuadors Vulkane, Páramo und Nebelwälder.",
+    "quickLinks": "Schnellzugriff",
+    "topTours": "Expeditionen",
+    "contact": "Kontakt",
+    "follow": "Folgt uns",
+    "rights": "Alle Rechte vorbehalten.",
+    "location": "Quito, Ecuador"
+  },
+  "contact": {
+    "whatsappLabel": "WhatsApp",
+    "whatsappNumber": "+593 987 558 510",
+    "whatsappLink": "https://wa.me/593987558510",
+    "salesUsaLabel": "Vertrieb USA",
+    "salesUsaNumber": "+1 970 531 4997",
+    "email": "info@gravitylines.ec",
+    "base": "Quito, Ecuador",
+    "responseHint": "Wir antworten innerhalb von 24 Stunden. WhatsApp ist am schnellsten."
+  },
+  "locale": {
+    "switch": "Sprache",
+    "currentLabel": "Aktuelle Sprache"
+  },
+  "common": {
+    "loading": "Lädt…",
+    "empty": "Noch nichts zu zeigen.",
+    "soon": "Bald verfügbar",
+    "from": "Ab",
+    "duration": "Dauer",
+    "difficulty": "Schwierigkeit",
+    "location": "Ort",
+    "includes": "Inklusive",
+    "back": "Zurück",
+    "filterAll": "Alle"
+  },
+  "errors": {
+    "notFound": "Seite nicht gefunden",
+    "notFoundBody": "Diese Seite existiert nicht oder wurde verschoben.",
+    "backHome": "Zur Startseite"
+  }
+}

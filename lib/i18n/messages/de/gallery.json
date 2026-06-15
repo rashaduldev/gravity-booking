@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Galerie · Gravity Lines",
+    "description": "Bilder unserer Routen und Abenteuer in den Anden Ecuadors."
+  },
+  "hero": {
+    "eyebrow": "Galerie",
+    "title": "Momente vom Trail",
+    "subtitle": "Eindrücke aus den Tagen, die wir mit Ridern aus aller Welt durch Ecuador gefahren sind."
+  },
+  "filters": {
+    "all": "Alle",
+    "trails": "Trails",
+    "landscapes": "Landschaften",
+    "riders": "Rider"
+  },
+  "altDefault": "Gravity Lines — MTB-Expedition in den ecuadorianischen Anden",
+  "items": [
+    { "id": "g1", "category": "trails", "alt": "Rider auf andinem Singletrail" },
+    { "id": "g2", "category": "landscapes", "alt": "Vulkanabfahrt im Abendlicht" },
+    { "id": "g3", "category": "riders", "alt": "Rider im Nebelwald" },
+    { "id": "g4", "category": "landscapes", "alt": "Andengipfel im Morgenlicht" },
+    { "id": "g5", "category": "trails", "alt": "Trail durch vulkanisches Gelände" },
+    { "id": "g6", "category": "riders", "alt": "Enduro-Rider in enger Kurve" },
+    { "id": "g7", "category": "landscapes", "alt": "Nebelwaldtal im Dunst" },
+    { "id": "g8", "category": "trails", "alt": "Höhentrail, der sich durch den Páramo schlängelt" },
+    { "id": "g9", "category": "riders", "alt": "Rider in einer steilen Abfahrt" }
+  ],
+  "cta": {
+    "title": "Gefällt dir, was du siehst?",
+    "body": "Komm auf den nächsten Trip und schreib deine eigenen Andengeschichten.",
+    "primary": "Tour buchen"
+  }
+}

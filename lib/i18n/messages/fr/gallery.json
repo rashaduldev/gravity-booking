@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Galerie · Gravity Lines",
+    "description": "Photos de nos sorties à travers les Andes équatoriennes."
+  },
+  "hero": {
+    "eyebrow": "Galerie",
+    "title": "Instants sur le sentier",
+    "subtitle": "Quelques images des sorties qu'on a montées sur les terrains les plus impressionnants de l'Équateur."
+  },
+  "filters": {
+    "all": "Toutes",
+    "trails": "Sentiers",
+    "landscapes": "Paysages",
+    "riders": "Riders"
+  },
+  "altDefault": "Gravity Lines — expédition VTT dans les Andes équatoriennes",
+  "items": [
+    { "id": "g1", "category": "trails", "alt": "Riders sur singletrack andin" },
+    { "id": "g2", "category": "landscapes", "alt": "Descente volcanique au coucher du soleil" },
+    { "id": "g3", "category": "riders", "alt": "Rider dans la forêt de nuages" },
+    { "id": "g4", "category": "landscapes", "alt": "Pics andins au lever du soleil" },
+    { "id": "g5", "category": "trails", "alt": "Sentier à travers terrain volcanique" },
+    { "id": "g6", "category": "riders", "alt": "Rider enduro en virage" },
+    { "id": "g7", "category": "landscapes", "alt": "Vallée de forêt de nuages dans la brume" },
+    { "id": "g8", "category": "trails", "alt": "Sentier d'altitude à travers le páramo" },
+    { "id": "g9", "category": "riders", "alt": "Rider en descente sur sentier raide" }
+  ],
+  "cta": {
+    "title": "Envie d'en être ?",
+    "body": "Rejoignez le prochain tour et créez vos propres souvenirs dans les Andes.",
+    "primary": "Réserver votre tour"
+  }
+}

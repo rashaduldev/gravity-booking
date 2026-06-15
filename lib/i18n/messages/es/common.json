@@ -1,0 +1,73 @@
+{
+  "brand": {
+    "name": "Gravity Lines",
+    "tagline": "Expediciones de MTB enduro y descenso por los Andes"
+  },
+  "nav": {
+    "home": "Inicio",
+    "tours": "Expediciones",
+    "riderProfile": "Perfil del Rider",
+    "calendar": "Calendario",
+    "about": "Nosotros",
+    "gallery": "Galería",
+    "blog": "Blog",
+    "contact": "Contacto"
+  },
+  "cta": {
+    "book": "Reservar ahora",
+    "bookNow": "Reservar",
+    "exploreTours": "Ver expediciones",
+    "viewAllTours": "Ver todas las expediciones",
+    "whatsapp": "Escríbenos por WhatsApp",
+    "whatsappShort": "WhatsApp",
+    "learnMore": "Conoce el equipo",
+    "contactUs": "Contáctanos",
+    "getQuote": "Solicitar cotización",
+    "readMore": "Leer más",
+    "subscribe": "Suscribirme",
+    "bookYourTour": "Reserva tu tour",
+    "sendMessage": "Enviar mensaje",
+    "viewTour": "Ver tour",
+    "viewAll": "Ver todos"
+  },
+  "footer": {
+    "tagline": "Expediciones guiadas de riding de gravedad por los volcanes, el páramo y los bosques nublados del Ecuador.",
+    "quickLinks": "Enlaces rápidos",
+    "topTours": "Expediciones",
+    "contact": "Contacto",
+    "follow": "Síguenos",
+    "rights": "Todos los derechos reservados.",
+    "location": "Quito, Ecuador"
+  },
+  "contact": {
+    "whatsappLabel": "WhatsApp",
+    "whatsappNumber": "+593 987 558 510",
+    "whatsappLink": "https://wa.me/593987558510",
+    "salesUsaLabel": "Ventas EE. UU.",
+    "salesUsaNumber": "+1 970 531 4997",
+    "email": "info@gravitylines.ec",
+    "base": "Quito, Ecuador",
+    "responseHint": "Te respondemos en menos de 24 horas. WhatsApp es lo más rápido."
+  },
+  "locale": {
+    "switch": "Idioma",
+    "currentLabel": "Idioma actual"
+  },
+  "common": {
+    "loading": "Cargando…",
+    "empty": "Aún no hay contenido para mostrar.",
+    "soon": "Próximamente",
+    "from": "Desde",
+    "duration": "Duración",
+    "difficulty": "Dificultad",
+    "location": "Ubicación",
+    "includes": "Incluye",
+    "back": "Volver",
+    "filterAll": "Todos"
+  },
+  "errors": {
+    "notFound": "Página no encontrada",
+    "notFoundBody": "La página que buscas no existe o fue movida.",
+    "backHome": "Volver al inicio"
+  }
+}

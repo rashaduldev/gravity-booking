@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Blog · Gravity Lines",
+    "description": "Historias del sendero, guías de rutas y consejos para rodar en los Andes."
+  },
+  "hero": {
+    "eyebrow": "Blog",
+    "title": "Historias del sendero",
+    "subtitle": "Guías de rutas, consejos de equipo y crónicas de nuestras travesías por los Andes."
+  },
+  "newsletter": {
+    "title": "Recibe nuestras novedades",
+    "body": "Nuevas rutas, fechas abiertas y descuentos para los que reservan primero — directo a tu correo.",
+    "placeholder": "Tu correo electrónico",
+    "submit": "Suscribirme",
+    "success": "Gracias por suscribirte. Pronto sabrás de nosotros."
+  },
+  "cta": {
+    "title": "¿Tienes preguntas?",
+    "body": "Escríbenos para planear tu próximo viaje o resolver dudas sobre cualquiera de nuestras rutas.",
+    "primary": "Contáctanos"
+  },
+  "posts": [
+    {
+      "slug": "top-5-enduro-trails-quito",
+      "tag": "Guía de rutas",
+      "date": "2024-11-15",
+      "title": "Top 5 senderos de enduro cerca de Quito",
+      "excerpt": "De las faldas del Pichincha al cráter de Pululahua — los mejores singletracks a una hora de la capital.",
+      "body": [
+        { "type": "p", "text": "Quito está rodeada por algunos de los volcanes más activos del país y eso, para un rider, significa una sola cosa: singletracks por todos lados. Aquí los cinco que recomendamos a quien tiene un fin de semana." },
+        { "type": "h2", "text": "1. Pichincha — la línea clásica" },
+        { "type": "p", "text": "Salida desde el TelefériQo, descenso técnico hasta Cruz Loma. La línea más clásica de la ciudad." },
+        { "type": "h2", "text": "2. Pululahua — dentro del cráter" },
+        { "type": "p", "text": "Bajada por el borde del cráter del Pululahua. Vistas únicas y un terreno totalmente diferente al volcánico." },
+        { "type": "h2", "text": "3. Lloa — alpino pero accesible" },
+        { "type": "p", "text": "Subida en shuttle hasta Lloa, descenso por bosques de eucalipto y pastizales abiertos." },
+        { "type": "h2", "text": "4. Antisana — alta montaña" },
+        { "type": "p", "text": "Más exigente. Recomendamos hacerlo con guía la primera vez." },
+        { "type": "h2", "text": "5. Cumbayá DH — bike park casero" },
+        { "type": "p", "text": "Pistas trabajadas por la comunidad local. Ideal para practicar sin viajar lejos." }
+      ]
+    },
+    {
+      "slug": "what-to-pack-multi-day-mtb-ecuador",
+      "tag": "Equipo",
+      "date": "2024-10-28",
+      "title": "Qué llevar en un tour multi-día por el Ecuador",
+      "excerpt": "Equipo esencial, capas de ropa y consejos prácticos para rodar en los Andes — donde pasas de 4.800 m al bosque nublado en una sola jornada.",
+      "body": [
+        { "type": "p", "text": "El truco con Ecuador es que en un día puedes vivir cuatro climas. Esta es la lista corta que entregamos a los riders antes de un multi-día." },
+        { "type": "h2", "text": "Capas de ropa" },
+        { "type": "p", "text": "Camiseta técnica, manguitos, chaqueta cortavientos y un impermeable ligero. Olvida el algodón." },
+        { "type": "h2", "text": "Protección" },
+        { "type": "p", "text": "Casco integral si vas a descenso, rodilleras siempre, coderas si el terreno es técnico." },
+        { "type": "h2", "text": "Hidratación y energía" },
+        { "type": "p", "text": "Mochila de hidratación de 2 L mínimo y geles para las jornadas largas." }
+      ]
+    },
+    {
+      "slug": "chimborazo-descent-firsthand",
+      "tag": "Aventura",
+      "date": "2024-09-12",
+      "title": "Chimborazo: bajar desde los 4.800 m al valle",
+      "excerpt": "Crónica en primera persona del descenso más extremo que ofrecemos — más de 2.000 m de desnivel en la montaña más alta del Ecuador.",
+      "body": [
+        { "type": "p", "text": "Llegamos al refugio del Chimborazo a las seis de la mañana. Hace frío, el oxígeno escasea y todo el grupo está callado mirando hacia abajo." },
+        { "type": "h2", "text": "La salida" },
+        { "type": "p", "text": "Los primeros metros son arena volcánica. La bici flota antes de morder." },
+        { "type": "h2", "text": "El descenso" },
+        { "type": "p", "text": "Dos mil metros de desnivel continuo. Cambias de paisaje cada veinte minutos." },
+        { "type": "h2", "text": "El final" },
+        { "type": "p", "text": "Llegamos al valle con las piernas hechas y la sonrisa intacta. Es por esto que rodamos." }
+      ]
+    },
+    {
+      "slug": "prepare-for-high-altitude-mtb",
+      "tag": "Consejos",
+      "date": "2024-08-05",
+      "title": "Cómo prepararte para rodar en altura",
+      "excerpt": "Aclimatación, hidratación y entrenamiento para sacarle el máximo provecho a tu viaje a los Andes.",
+      "body": [
+        { "type": "p", "text": "Rodar a 4.000 m no es lo mismo que rodar a nivel del mar. Estas son las claves que damos a los riders que vienen de lejos." },
+        { "type": "h2", "text": "Aclimatación" },
+        { "type": "p", "text": "Llega a Quito (2.850 m) al menos 48 horas antes del primer tour. El cuerpo necesita tiempo." },
+        { "type": "h2", "text": "Hidratación" },
+        { "type": "p", "text": "Mínimo 3 L de agua por día. El aire seco engaña." },
+        { "type": "h2", "text": "Entrenamiento previo" },
+        { "type": "p", "text": "Salidas largas y trabajo de fuerza en piernas las cuatro semanas previas al viaje." }
+      ]
+    }
+  ]
+}

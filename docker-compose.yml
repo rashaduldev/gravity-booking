@@ -1,0 +1,143 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Gravity Lines — Dokploy (Docker Compose) deployment
+#
+#   postgres   built-in database (volume-backed, private — not publicly exposed)
+#   migrate    one-shot migration (behind the `migrate` profile, run on demand)
+#   website    public marketing site   → PORT 3110 → previewgravitylines.tuwebeconomica.cloud
+#   booking    admin panel + embed/api → PORT 3111 → bookinggravitylines.tuwebeconomica.cloud
+#
+# This stack runs its OWN Postgres internally (no external DB needed).
+# DATABASE_URL is DERIVED from POSTGRES_USER/PASSWORD/DB below, so the app and
+# the database can never drift out of sync — you only set the password once.
+#
+# Set secrets (see .env.example) in the Dokploy "Environment" tab. The two app
+# services also join the external `dokploy-network` so Traefik can route them.
+# ─────────────────────────────────────────────────────────────────────────────
+
+services:
+  postgres:
+    # 17 (not 16): the existing `gravity-pgdata` volume was initialized by PG17,
+    # and Postgres refuses to start on a data dir from a newer major version.
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-gravity}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-gravity}
+      POSTGRES_DB: ${POSTGRES_DB:-gravity}
+    volumes:
+      - gravity-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-gravity} -d ${POSTGRES_DB:-gravity}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - internal
+
+  # Migrations stay decoupled from the deploy (profile = not started by
+  # `docker compose up`). Run on demand once the DB is healthy:
+  #   docker compose --profile migrate run --rm --build migrate
+  migrate:
+    profiles: ["migrate"]
+    build:
+      context: .
+      target: migrator
+    restart: "no"
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: postgres://${POSTGRES_USER:-gravity}:${POSTGRES_PASSWORD:-gravity}@postgres:5432/${POSTGRES_DB:-gravity}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - internal
+
+  website:
+    build:
+      context: .
+      target: runner
+    image: gravity-lines:latest
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      PORT: "3110"
+      APP_URL: ${WEBSITE_APP_URL}
+      DATABASE_URL: postgres://${POSTGRES_USER:-gravity}:${POSTGRES_PASSWORD:-gravity}@postgres:5432/${POSTGRES_DB:-gravity}
+      SESSION_COOKIE_SECRET: ${SESSION_COOKIE_SECRET}
+      MARKETING_TENANT_SLUG: ${MARKETING_TENANT_SLUG}
+      PAYPAL_CLIENT_ID: ${PAYPAL_CLIENT_ID}
+      PAYPAL_CLIENT_SECRET: ${PAYPAL_CLIENT_SECRET}
+      PAYPAL_ENV: ${PAYPAL_ENV:-sandbox}
+      PAYPAL_WEBHOOK_ID: ${PAYPAL_WEBHOOK_ID:-}
+      SMTP_HOST: ${SMTP_HOST}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USER: ${SMTP_USER}
+      SMTP_PASS: ${SMTP_PASS}
+      SMTP_FROM: ${SMTP_FROM}
+      UPSTASH_REDIS_REST_URL: ${UPSTASH_REDIS_REST_URL:-}
+      UPSTASH_REDIS_REST_TOKEN: ${UPSTASH_REDIS_REST_TOKEN:-}
+    volumes:
+      - gravity-uploads:/app/public/uploads
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - internal
+      - dokploy-network
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=dokploy-network
+      - traefik.http.routers.gl-website.rule=Host(`previewgravitylines.tuwebeconomica.cloud`)
+      - traefik.http.routers.gl-website.entrypoints=websecure
+      - traefik.http.routers.gl-website.tls.certresolver=letsencrypt
+      - traefik.http.services.gl-website.loadbalancer.server.port=3110
+
+  booking:
+    # Reuses the image built by `website` — no second build.
+    image: gravity-lines:latest
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      PORT: "3111"
+      APP_URL: ${BOOKING_APP_URL}
+      DATABASE_URL: postgres://${POSTGRES_USER:-gravity}:${POSTGRES_PASSWORD:-gravity}@postgres:5432/${POSTGRES_DB:-gravity}
+      SESSION_COOKIE_SECRET: ${SESSION_COOKIE_SECRET}
+      MARKETING_TENANT_SLUG: ${MARKETING_TENANT_SLUG}
+      PAYPAL_CLIENT_ID: ${PAYPAL_CLIENT_ID}
+      PAYPAL_CLIENT_SECRET: ${PAYPAL_CLIENT_SECRET}
+      PAYPAL_ENV: ${PAYPAL_ENV:-sandbox}
+      PAYPAL_WEBHOOK_ID: ${PAYPAL_WEBHOOK_ID:-}
+      SMTP_HOST: ${SMTP_HOST}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USER: ${SMTP_USER}
+      SMTP_PASS: ${SMTP_PASS}
+      SMTP_FROM: ${SMTP_FROM}
+      UPSTASH_REDIS_REST_URL: ${UPSTASH_REDIS_REST_URL:-}
+      UPSTASH_REDIS_REST_TOKEN: ${UPSTASH_REDIS_REST_TOKEN:-}
+    volumes:
+      - gravity-uploads:/app/public/uploads
+    depends_on:
+      postgres:
+        condition: service_healthy
+      website:
+        condition: service_started
+    networks:
+      - internal
+      - dokploy-network
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=dokploy-network
+      - traefik.http.routers.gl-booking.rule=Host(`bookinggravitylines.tuwebeconomica.cloud`)
+      - traefik.http.routers.gl-booking.entrypoints=websecure
+      - traefik.http.routers.gl-booking.tls.certresolver=letsencrypt
+      - traefik.http.services.gl-booking.loadbalancer.server.port=3111
+
+volumes:
+  gravity-pgdata:
+  gravity-uploads:
+
+networks:
+  internal:
+  # Created by Dokploy; Traefik routes the public domains from here.
+  dokploy-network:
+    external: true

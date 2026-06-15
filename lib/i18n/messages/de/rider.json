@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "title": "Rider-Profil · Gravity Lines",
+    "description": "Gravity Lines ist für Fahrer konzipiert, die mit technischem Gelände, langen Abfahrten, Höhe und aufeinanderfolgenden Fahrtagen in natürlicher Bergumgebung vertraut sind."
+  },
+  "hero": {
+    "eyebrow": "Rider-Profil",
+    "title": "Wer auf diese Linien gehört",
+    "subtitle": "Gravity Lines ist für Fahrer konzipiert, die mit technischem Gelände, langen Abfahrten, Höhe und aufeinanderfolgenden Fahrtagen in natürlicher Bergumgebung vertraut sind."
+  },
+  "intro": {
+    "eyebrow": "Bevor du fährst",
+    "title": "Das sind lebendige Pfade, keine gebauten Trails",
+    "body": [
+      "Du fährst keine für Bikes gebauten Trails. Du fährst Pfade, die lange existierten, bevor das Mountainbiken in die Anden kam. Viele unserer Linien wurden über Jahrhunderte von indigenen Gemeinschaften, Bauern, Händlern und Hirten geformt, die sich durch vulkanisches Gelände in großer Höhe bewegten.",
+      "Was wir heute fahren, sind lebendige Pfade — roh, natürlich, unperfekt und zutiefst lohnend für Fahrer, die mit dem Gelände gehen, statt dagegen anzukämpfen. Das ist kein Bikepark-Riding. Es gibt keine maschinell gebauten Flow-Trails oder geformten Sprunglinien. Das Gelände ist echt: Vulkangestein, loser Boden, durchwurzelte Abschnitte, Viehpfade, Off-Camber-Kurven, offene Hänge und ständig wechselnde Oberflächen."
+    ]
+  },
+  "sections": [
+    {
+      "title": "Technisches Niveau",
+      "body": "Diese Abfahrten sind für erfahrene Fahrer konzipiert, die sich in natürlichem Gelände wohlfühlen. Du musst kein Racer oder Profi sein, aber du solltest dich bereits sicher fühlen, technische Trails zu fahren, lose Oberflächen zu meistern, Linien dynamisch zu wählen und dich an wechselnde Bedingungen anzupassen.\n\nTrockener vulkanischer Boden kann sich nach Regen schnell in Schlamm verwandeln und Traktion, Bremspunkte und Linienwahl völlig verändern. Fühlt sich ein Abschnitt außerhalb deiner Komfortzone an, gibt es keinen Zwang — ein Hindernis zu schieben ist immer in Ordnung. Die Trails belohnen Fluss, Balance und Geländegespür weit mehr als unkontrolliertes Tempo."
+    },
+    {
+      "title": "Körperliche Anforderung",
+      "body": "Das sind volle Tage in den Bergen in der Höhe, oft in abgelegenem Gelände fern jeder städtischen Infrastruktur. Fahrzeuge bringen dich zu vielen Startpunkten, aber einmal auf dem Trail solltest du bis zum Extraktionspunkt selbstständig sein.\n\nManche Routen umfassen Schiebepassagen, unebenes Gelände, wechselndes Wetter und lange Abfahrten, die stetigen Fokus und Energie erfordern. Du musst kein Ausdauerathlet sein — das Ziel ist, bequem, wach und in der Lage zu bleiben, das Gelände von Anfang bis Ende zu genießen."
+    },
+    {
+      "title": "Höhe",
+      "body": "Unsere Routen verlaufen von niedrigeren Andenlagen bis zu hohem vulkanischem Gelände über 4.800 m / 15.750 ft. Manche Erlebnisse finden in moderaten Höhen statt, andere führen tief in hohes vulkanisches Gelände, wo die Höhe zu einem viel größeren Faktor für Atmung, Erholung, Hydration und Energie wird.\n\nHöhe wirkt auf jeden anders, besonders über 4.000 m / 13.100 ft. Wer sein Tempo gut dosiert, hydriert bleibt und anpassungsfähig ist, holt deutlich mehr aus dem Erlebnis. Auf längeren Expeditionen ist der Verlauf so strukturiert, dass sich Fahrer mit steigender Höhe anpassen können."
+    },
+    {
+      "title": "Empfohlenes Bike-Setup",
+      "body": "Ein modernes Enduro-Bike wird dringend empfohlen, idealerweise mit mindestens 140 mm Federweg hinten und 160 mm vorne. Manche Routen lassen sich auf leichteren Trailbikes fahren, doch das Gelände passt besser zu stabilen, aggressiven Setups mit starken Bremsen, guter Federung und aggressiven Reifen für lose, variable Bedingungen.\n\nEin gut gewartetes Bike ist unerlässlich. Leihbikes können je nach Verfügbarkeit über lokale Partner verfügbar sein, doch eigene Schutzausrüstung — inklusive Helm und Protektoren — solltest du selbst mitbringen."
+    },
+    {
+      "title": "Was das nicht ist",
+      "body": "Das ist keine Anfänger-Erfahrung und keine geschliffene Bikepark-Umgebung mit perfekt geformten Trails und berechenbarem Riding. Es geht auch nicht darum, gegen die Uhr zu fahren oder der Gruppe etwas zu beweisen. Manche fahren schneller als andere, und das ist völlig in Ordnung. Das Ziel ist, gut zu fahren, präsent zu sein und die Berge zu genießen, statt Tempo zu erzwingen, wo es nicht hingehört."
+    },
+    {
+      "title": "Wer hierher gehört",
+      "body": "Du hast Erfahrung im technischen Gelände — durch Enduro, Downhill, Naturtrails oder Jahre auf der Suche nach rohen Linien jenseits präparierter Bikeparks. Du liest gern Gelände, passt dich wechselnden Bedingungen an und findest Fluss auf Trails, die nie berechenbar sein sollten.\n\nWenn die Vorstellung, uralte vulkanische Pfade zu fahren, die von Generationen in den Anden geformt wurden, dich mehr anzieht als einschüchtert, bist du wahrscheinlich genau der richtige Fahrer. Du suchst keine perfekten Trails. Du suchst unvergessliche."
+    }
+  ],
+  "cta": {
+    "eyebrow": "Klingt nach dir?",
+    "title": "Finde deine Expedition",
+    "body": "Wenn das die Art von Riding ist, die du suchst, entdecke unsere Expeditionen oder melde dich — wir helfen dir, die richtige Route und Region zu wählen.",
+    "primary": "Expeditionen ansehen",
+    "secondary": "WhatsApp"
+  }
+}

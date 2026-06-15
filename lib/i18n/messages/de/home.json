@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "Gravity Lines — MTB-Enduro- & Downhill-Expeditionen durch die Anden",
+    "description": "Geführte MTB-Expeditionen durch Ecuadors vielfältiges Bergterrain, konzipiert für erfahrene Fahrer, die technische Abfahrten, effiziente Logistik und gepflegte Unterkünfte suchen."
+  },
+  "hero": {
+    "eyebrow": "Ecuador · Anden",
+    "title": "MTB-Enduro- & Downhill-Expeditionen durch die Anden",
+    "subtitle": "Geführte MTB-Expeditionen durch Ecuadors vielfältiges Bergterrain, konzipiert für erfahrene Fahrer, die technische Abfahrten, effiziente Logistik und gepflegte Unterkünfte suchen.",
+    "primaryCta": "Expeditionen ansehen",
+    "secondaryCta": "Jetzt buchen"
+  },
+  "stats": {
+    "title": "Rund um das Gelände gebaut",
+    "items": [
+      { "value": 4800, "label": "Maximale Höhe (m)" },
+      { "value": 9, "label": "Tage · Flaggschiff-Expedition" },
+      { "value": 3, "label": "Unterkunfts-Basen" },
+      { "value": 5, "label": "Ökosysteme in einer Reise" }
+    ]
+  },
+  "categories": {
+    "eyebrow": "Warum Gravity Lines",
+    "title": "Warum wir anders sind",
+    "subtitle": "Kurz, klar und rund ums Fahren aufgebaut — kein generischer Tourismus.",
+    "items": [
+      {
+        "title": "Geografie",
+        "body": "Ecuadors kompakte Geografie lässt Fahrer mehrere Ökosysteme — Páramo, Nebelwald, trockenes Andenterrain und subtropische Zonen — innerhalb einer einzigen Expedition erleben, während Logistik und Reisefluss durchweg effizient bleiben."
+      },
+      {
+        "title": "Ausführung",
+        "body": "Gut getaktete Reisepläne verbinden fordernde Fahrtage mit Erholung, Akklimatisierung und sinnvoller Zeit abseits des Bikes — für einen durchgehend stimmigen Rhythmus."
+      },
+      {
+        "title": "Lokale Verbindung",
+        "body": "Das Erlebnis reicht über die Trails hinaus: die Landschaften, Bergorte, das Essen und die Fahrkultur, die die ecuadorianischen Anden prägen."
+      }
+    ]
+  },
+  "marquee": {
+    "items": ["Quito", "Chimborazo", "Cotopaxi", "Mamarumi", "Hieleros", "Chota-Tal", "Imbabura", "Otavalo"]
+  },
+  "aboutPreview": {
+    "eyebrow": "Wer wir sind",
+    "title": "Keine Tourismusagentur. Eine Gravity-Expeditions-Crew.",
+    "body1": "Gravity Lines soll sich technisch, geerdet, fahrerorientiert und premium anfühlen — verbunden mit echtem Andenterrain. Wir bauen geführte Gravity-Expeditionen durch Ecuador rund um rohes Gelände, effiziente Logistik und lokales Wissen.",
+    "body2": "Kleine Gruppen, terrain-first-Riding, sorgfältiges Tempo und Erholung sowie Routen, die auf echter lokaler Erfahrung beruhen — kein Pauschalpaket. Deine Aufgabe ist das Fahren; den Rest übernehmen wir.",
+    "cta": "Über Gravity Lines"
+  },
+  "parallax": {
+    "title": "Warum Ecuador fahren?",
+    "subtitle": "Vulkanisches Gelände, Höhen-Riding und echte Trail-Vielfalt in einer kompakten Geografie. In einer einzigen Reise durchquerst du Nebelwald, Páramo, hohes Andenterrain, trockene Täler und subtropische Zonen — und verbindest lange natürliche Abfahrten, ohne Tage an Transfers zu verlieren."
+  },
+  "testimonials": {
+    "eyebrow": "Von den Fahrern",
+    "title": "Was Fahrer sagen",
+    "subtitle": "Ehrliches Feedback von Menschen, die mit uns die Anden gefahren sind."
+  },
+  "cta": {
+    "eyebrow": "Plane deine Expedition",
+    "title": "Bereit, die Anden zu fahren?",
+    "body": "Sichere deine Termine oder frag uns alles über unsere Expeditionen. Private Touren und individuelle Reisepläne für Gruppen verfügbar.",
+    "primary": "Kontakt",
+    "secondary": "Auf WhatsApp schreiben"
+  }
+}
